@@ -1,0 +1,8 @@
+# Image Patch Mapping - Dependencies
+# Install with: pip install -r requirements.txt
+
+# Core dependencies
+numpy>=1.19.0
+opencv-python>=4.5.0
+scipy>=1.5.0
+matplotlib>=3.3.0
